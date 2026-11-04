@@ -25,23 +25,26 @@
 
 
 function numeros (int $numero,int $numero1,string $operacao) {
-   
-  $soma=$numero + $numero1;
-      $subtracao=$numero-$numero1;
-      $multiplicacao=$numero*$numero1;
-      $divisao=$numero/$numero1;
-      if($operacao=="+"){
-        echo"a soma é $soma";
+
+     if($operacao=="+"){
+       return ($numero+$numero1);
       }
-      elseif($operacao=="-"){
-        echo"a subtração é $subtracao";
+     elseif($operacao=="-"){
+     return ($numero-$numero1);
       }
       elseif($operacao=="*"){
-        echo"a multiplacação é $multiplicacao";
+       return($numero*$numero1);
       }
       elseif($operacao=="/"){
-        echo "a divisão é $divisao";
+        if($numero==0){
+          echo"Não é possivel efectuar a divisão";
+        }
+       return($numero/$numero1);
       }
+      else{
+        echo"operação inválida";
+      }
+      
 }
 
 
