@@ -60,4 +60,7 @@ var_dump($posicaoDoispontos);
 
 var_dump(substr($filme['nome'],0,$posicaoDoispontos));
 
+
+
+
 ?>
