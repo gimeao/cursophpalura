@@ -17,7 +17,6 @@ for ($contador = 1; $contador < $argc; $contador++) {
     $notas[] = (float) $argv[$contador];
 }
 
-
 $notaFilme = array_sum($notas)/$quantidadeNota;
 $planoPrime = true;
 
@@ -42,8 +41,6 @@ $filme = [
     "nota" => 7.8,
     "genero" => "super herói",
 
-
-
 ];
 
 echo " O ano do filme é " . $filme["ano"] . "\n";
@@ -51,14 +48,16 @@ echo " O ano do filme é " . $filme["ano"] . "\n";
 var_dump($notas);
 sort($notas);
 var_dump($notas);
-$maioNota=min($notas);
-var_dump($maioNota);
+$menorNota= min($notas);
+echo "a menor nota é " .  $menorNota ."\n";
 
-var_dump($filme['nome']);
-$posicaoDoispontos=strpos($filme['nome'],':');
-var_dump($posicaoDoispontos);
+var_dump ($filme['nome']);
+$posicaoDoisPontos=strpos($filme['nome'], ':');
+var_dump($posicaoDoisPontos);
 
-var_dump(substr($filme['nome'],0,$posicaoDoispontos));
+
+var_dump(substr($filme['nome'],4));
+
 
 
 
